@@ -1,0 +1,89 @@
+name: flutter_clean_architecture
+description: A Very Good Project created by Very Good CLI.
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  auto_route: ^11.1.0
+  bloc: ^9.2.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_localizations:
+    sdk: flutter
+  freezed_annotation: ^3.1.0
+  get_it: ^8.3.0
+  google_fonts: ^8.1.0
+  injectable: ^3.0.0
+  injectable_generator: ^3.0.2
+  intl: ^0.20.2
+  freezed: ^3.2.5
+  json_annotation: ^4.11.0
+  logger: ^2.7.0
+  flutter_secure_storage: ^10.1.0
+  mocktail: ^1.0.5
+  table_calendar: ^3.2.0
+  dio: ^5.9.2
+  retrofit: ^4.9.2
+  gap: ^3.0.1
+  auto_size_text: ^3.0.0
+  flutter_svg: ^2.3.0
+  flutter_lints: ^6.0.0
+  shared_preferences: ^2.5.5
+  flutter_screenutil: ^5.9.3
+  connectivity_plus: ^7.1.1
+  flutter_gen: ^5.14.1
+  webview_flutter: ^4.13.1
+  syncfusion_flutter_charts: ^34.1.29
+  url_launcher: ^6.3.2
+  isar_e2m:
+    git:
+      url: git@vcs.technonext.com:TechnoNext/mobile-apps/flutter-packages/isar_e2m.git
+      ref: v0.1.0
+  isar_community: ^3.3.0
+  isar_community_flutter_libs: ^3.3.0
+  path_provider: ^2.1.5
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+  fl_chart: ^0.70.2
+  visibility_detector: ^0.4.0+2
+  flutter_slidable: ^4.0.3
+  notification_manager:
+    path: packages/notification_manager
+
+dev_dependencies:
+  isar_community_generator: ^3.3.0
+  auto_route_generator: ^10.5.0
+  build_runner: ^2.15.0
+  flutter_test:
+    sdk: flutter
+  json_serializable: ^6.13.2
+  retrofit_generator: ^10.2.6
+  flutter_gen_runner: ^5.14.1
+  very_good_analysis: ^10.2.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: "assets/images/app_icon.png"
+  android_12:
+    image: "assets/images/app_icon.png"
+    color: "#ffffff"
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/images/

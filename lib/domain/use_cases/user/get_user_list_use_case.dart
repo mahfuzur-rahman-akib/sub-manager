@@ -1,0 +1,14 @@
+import 'package:injectable/injectable.dart';
+import 'package:flutter_clean_architecture/domain/entity/base/base_entity.dart';
+import 'package:flutter_clean_architecture/domain/repository/user/user_repository.dart';
+import 'package:flutter_clean_architecture/domain/use_cases/base/base_use_case.dart';
+
+@singleton
+class GetUserListUseCase with BaseUseCase<List<UserEntity>> {
+  GetUserListUseCase(this._userRepository);
+
+  final UserRepository _userRepository;
+
+  @override
+  Future<List<UserEntity>> execute() => _userRepository.getUserList();
+}
